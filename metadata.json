@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Curated scrolling news feed, isolated custom feeds, AI multi-topic tagging, saved lists, Discover grid, and native in-app video playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

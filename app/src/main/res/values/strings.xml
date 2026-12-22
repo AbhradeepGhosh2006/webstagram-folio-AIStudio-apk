@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="nav_news_feed">News Feed</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_topics">Topics</string>
+    <string name="nav_saved">Saved</string>
+    <string name="action_add_link">Add Link</string>
+    <string name="main_feed_title">Main Feed</string>
+    <string name="main_feed_subtitle">All websites across your library</string>
+    <string name="hint_long_press_feed">Long-press News Feed to switch custom feeds</string>
+    <string name="empty_feed_title">Your Folio is ready</string>
+    <string name="empty_feed_body">Paste any website link to read articles, play embedded videos natively, and auto-tag topics.</string>
+    <string name="empty_custom_feed_title">This custom feed is empty</string>
+    <string name="empty_custom_feed_body">Only websites you explicitly assign to this feed will appear here.</string>
+    <string name="action_paste_first_link">Paste Your First Link</string>
+    <string name="action_load_samples">Explore Sample Sites</string>
+    <string name="action_see_more">See more</string>
+    <string name="action_show_less">Show less</string>
+    <string name="action_read_full">Read full page</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_feeds">Feeds</string>
+    <string name="action_topics">Topics</string>
+</resources>
